@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Arena-9 网络对抗竞赛官方网站 · 授权攻防演练赛事 · 主办方 Arena-9 组委会。当前第三周主赛程进行中。">
-  <title>Arena-9 网络对抗竞赛 · 官方网站</title>
+  <meta name="description" content="Arena-9 网络对抗竞赛 · 青岚大学网络空间安全学院主办的院内邀请制攻防竞赛。当前第三周主赛程进行中。">
+  <title>Arena-9 网络对抗竞赛 · 青岚大学网络空间安全学院</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/main.js" defer></script>
@@ -32,45 +32,51 @@
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero">
-      <div class="container hero-inner">
-        <span class="kicker"><span class="dot"></span>授权攻防演练赛事</span>
-        <h1>Arena-9 网络对抗竞赛</h1>
-        <p class="lede">
-          由 Arena-9 组委会主办的授权攻防演练赛事。参赛队在隔离靶场环境中围绕既定靶标开展攻防对抗，
-          以权限获取、留痕控制、交付质量与时间加成综合计分，评估真实场景下的工程化攻防与规范化交付能力。
-        </p>
-        <div class="hero-actions">
-          <span class="badge live"><span class="dot"></span>第三周 · 主赛程进行中</span>
-          <a class="btn btn-primary" href="schedule.html">查看赛程</a>
-          <a class="btn btn-ghost" href="rules.html">评分规则</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="kicker"><span class="dot"></span>院内邀请制 · 第九届</span>
+          <h1><span class="grad">Arena-9</span> 网络对抗竞赛</h1>
+          <p class="hero-org">青岚大学<span class="sep">/</span>网络空间安全学院</p>
+          <p class="lede">
+            面向网络空间安全专业的院内邀请制攻防竞赛。受邀队伍在学院隔离靶场中围绕既定靶标开展对抗，
+            以权益获取、留痕控制、交付质量与时间加成综合计分，检验工程化攻防与规范化交付能力。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="schedule.html">查看赛程 →</a>
+            <a class="btn btn-ghost" href="rules.html">评分规则</a>
+          </div>
         </div>
-        <div class="stats" style="margin-top:34px; max-width:760px;">
-          <div class="stat"><div class="n">23</div><div class="l">晋级主赛程队伍</div></div>
-          <div class="stat"><div class="n">4</div><div class="l">周 · 赛程阶段</div></div>
-          <div class="stat"><div class="n">W3</div><div class="l">当前 · 主赛程</div></div>
-          <div class="stat"><div class="n">4</div><div class="l">综合计分维度</div></div>
-        </div>
+
+        <aside class="hero-panel" aria-label="赛况面板">
+          <div class="panel-head"><span class="live-dot"></span>赛况面板<span class="panel-tag">LIVE</span></div>
+          <ul class="panel-rows">
+            <li><span>当前阶段</span><b>第三周 · 主赛程</b></li>
+            <li><span>赛程进度</span><b><span class="mini">W3</span> / W4</b></li>
+            <li><span>晋级队伍</span><b>23 支</b></li>
+            <li><span>评分维度</span><b>4 项</b></li>
+          </ul>
+          <div class="panel-progress"><div class="bar" style="width:75%"></div></div>
+          <div class="panel-foot">主赛程进行中 · 交付报告滚动评审</div>
+        </aside>
       </div>
     </section>
 
-    <!-- 赛事简介 -->
     <section class="section">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">赛事简介</div>
-          <h2>一场规范化的授权攻防演练</h2>
+          <h2>以赛促学的院内攻防对抗</h2>
           <p>
-            Arena-9 聚焦专业安全团队在受控环境下的攻防对抗能力。所有靶标均部署于隔离靶场，
-            赛事强调真实场景下的技术深度、过程可控与交付质量。
+            Arena-9 是青岚大学网络空间安全学院每年举办的院内竞赛，面向本院在读本科生与研究生，
+            以邀请制组织、在隔离靶场中进行，强调真实场景下的技术深度、过程可控与交付质量。
           </p>
         </div>
         <div class="grid cols-3">
           <div class="card">
-            <div class="icon">◎</div>
-            <h3>赛事定位</h3>
-            <p>面向专业安全团队的授权攻防演练，强调工程化攻防能力与规范化的技术交付。</p>
+            <div class="icon">✉</div>
+            <h3>院内邀请制</h3>
+            <p>由学院各实验室与教学班推荐队伍，经组委会审核后发出参赛邀请，不对外公开报名。</p>
           </div>
           <div class="card">
             <div class="icon">◈</div>
@@ -79,20 +85,19 @@
           </div>
           <div class="card">
             <div class="icon">⬡</div>
-            <h3>靶场环境</h3>
-            <p>全部靶标部署于隔离靶场，与公共互联网不互通，仅在本赛事授权范围内使用。</p>
+            <h3>隔离靶场</h3>
+            <p>全部靶标部署于学院攻防实验室的隔离靶场，与公共互联网及校园网均不互通。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 当前状态 -->
-    <section class="section tight" style="background:var(--surface); border-block:1px solid var(--line);">
+    <section class="section alt">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">当前状态</div>
           <h2>第三周 · 主赛程进行中</h2>
-          <p>主赛程于第三周开赛，23 支晋级队伍围绕隔离靶场靶标展开对抗，交付报告滚动评审中。</p>
+          <p>主赛程于 11 月 23 日开赛，23 支晋级队伍围绕隔离靶场靶标展开对抗，交付报告滚动评审中。</p>
         </div>
         <div class="table-wrap">
           <table>
@@ -102,7 +107,7 @@
             <tbody>
               <tr><td>第一周</td><td class="mono">11/09 – 11/15</td><td>环境调试</td><td><span class="badge done"><span class="dot"></span>已结束</span></td></tr>
               <tr><td>第二周</td><td class="mono">11/16 – 11/22</td><td>资格赛</td><td><span class="badge done"><span class="dot"></span>已结束</span></td></tr>
-              <tr class="is-live"><td><strong>第三周</strong></td><td class="mono">11/23 – 11/29</td><td>主赛程</td><td><span class="badge live"><span class="dot"></span>进行中</span></td></tr>
+              <tr class="is-live"><td><strong>第三周</strong></td><td class="mono">11/23 – 11/29</td><td><strong>主赛程</strong></td><td><span class="badge live"><span class="dot"></span>进行中</span></td></tr>
               <tr><td>第四周</td><td class="mono">11/30 – 12/06</td><td>决赛答辩</td><td><span class="badge upcoming"><span class="dot"></span>即将开始</span></td></tr>
             </tbody>
           </table>
@@ -110,31 +115,30 @@
       </div>
     </section>
 
-    <!-- 公告时间线 -->
     <section class="section">
       <div class="container">
-        <div class="grid cols-2" style="align-items:start; gap:40px;">
+        <div class="grid cols-2" style="align-items:start; gap:48px;">
           <div>
-            <div class="section-head" style="margin-bottom:18px;">
+            <div class="section-head" style="margin-bottom:20px;">
               <div class="eyebrow">赛事公告</div>
               <h2>2026 公告时间线</h2>
-              <p>赛事关键节点一览，完整历史见 <a href="history.html">历史页</a>。</p>
+              <p>本届赛事关键节点一览，往届回顾见 <a href="history.html">历史页</a>。</p>
             </div>
             <div class="note">
               <span class="mark">i</span>
-              <span>本赛事所有演练均在隔离靶场环境中进行，靶标与公共互联网不互通，仅供本赛事授权范围内的参赛队使用。</span>
+              <span>本赛事所有演练均在学院隔离靶场中进行，靶标与公共互联网及校园网不互通，仅限受邀参赛队在赛事范围内使用。</span>
             </div>
           </div>
           <ul class="timeline">
             <li class="muted">
               <div class="date">2026-10-12</div>
-              <div class="title">报名启动</div>
-              <p class="desc">第九届 Arena-9 网络对抗竞赛开放报名。</p>
+              <div class="title">邀请报名启动</div>
+              <p class="desc">向各实验室与教学班发出参赛邀请，受邀队伍开始确认报名。</p>
             </li>
             <li class="muted">
               <div class="date">2026-10-30</div>
               <div class="title">报名截止</div>
-              <p class="desc">共 86 支队伍完成报名与资格核验。</p>
+              <p class="desc">共 30 支受邀队伍确认参赛并完成资格核验。</p>
             </li>
             <li class="muted">
               <div class="date">2026-11-22</div>
@@ -161,8 +165,8 @@
     <div class="container">
       <div class="footer-inner">
         <div class="footer-brand">
-          <div class="fb-name">Arena-9 网络对抗竞赛组委会</div>
-          <p>授权攻防演练赛事。所有演练均在隔离靶场环境中进行，与公共互联网不互通。</p>
+          <div class="fb-name">Arena-9 网络对抗竞赛</div>
+          <p>青岚大学网络空间安全学院主办的院内邀请制竞赛。所有演练均在学院隔离靶场中进行，与公共互联网不互通。</p>
         </div>
         <div class="footer-cols">
           <div class="footer-col">
@@ -185,7 +189,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2025–<span id="year">2026</span> Arena-9 组委会</span>
+        <span>© 2025–<span id="year">2026</span> Arena-9 竞赛组委会 · 青岚大学网络空间安全学院</span>
         <span class="muted">示例展示站点 · 内容用于赛事信息公示</span>
       </div>
     </div>
