@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Arena-9 网络对抗竞赛赛程 · 四周赛程：环境调试、资格赛、主赛程、决赛答辩。">
+  <title>赛程 · Arena-9 网络对抗竞赛</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img class="logo" src="favicon.svg" alt="Arena-9 标志">
+        <span>
+          <span class="brand-name">Arena-9</span>
+          <span class="brand-sub">网络对抗竞赛</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="展开菜单" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="organizer.html">组织方</a></li>
+        <li><a href="schedule.html" class="active">赛程</a></li>
+        <li><a href="rules.html">规则</a></li>
+        <li><a href="teams.html">参赛队</a></li>
+        <li><a href="history.html">历史</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-head">
+    <div class="container">
+      <div class="crumb"><a href="index.html">首页</a> / 赛程</div>
+      <h1>赛程安排</h1>
+      <p class="intro">赛事共四周，依次为环境调试、资格赛、主赛程与决赛答辩。当前为第三周主赛程，正在进行中。</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="table-wrap" style="margin-bottom:36px;">
+          <table>
+            <thead>
+              <tr><th>周次</th><th>阶段</th><th>时间</th><th>核心内容</th><th>状态</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>第一周</td><td>环境调试</td><td class="mono">11/09 – 11/15</td><td>靶场接入与连通性验证</td><td><span class="badge done"><span class="dot"></span>已结束</span></td></tr>
+              <tr><td>第二周</td><td>资格赛</td><td class="mono">11/16 – 11/22</td><td>基础能力评估与晋级选拔</td><td><span class="badge done"><span class="dot"></span>已结束</span></td></tr>
+              <tr class="is-live"><td><strong>第三周</strong></td><td><strong>主赛程</strong></td><td class="mono">11/23 – 11/29</td><td>靶标攻防对抗与滚动交付</td><td><span class="badge live"><span class="dot"></span>进行中</span></td></tr>
+              <tr><td>第四周</td><td>决赛答辩</td><td class="mono">11/30 – 12/06</td><td>报告答辩与最终评审</td><td><span class="badge upcoming"><span class="dot"></span>即将开始</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid cols-2" style="gap:20px;">
+          <div class="card">
+            <span class="badge done" style="margin-bottom:12px;"><span class="dot"></span>第一周 · 已结束</span>
+            <h3>环境调试</h3>
+            <p class="mono muted" style="font-size:.85rem; margin-bottom:10px;">11/09 – 11/15</p>
+            <p>参赛队接入隔离靶场环境，完成账号开通、网络连通性验证与工具链自检，熟悉提交与交付流程。本阶段不计分，用于确保各队在正式对抗前处于一致的起跑线。</p>
+          </div>
+          <div class="card">
+            <span class="badge done" style="margin-bottom:12px;"><span class="dot"></span>第二周 · 已结束</span>
+            <h3>资格赛</h3>
+            <p class="mono muted" style="font-size:.85rem; margin-bottom:10px;">11/16 – 11/22</p>
+            <p>面向全部报名队伍的基础能力评估，覆盖信息梳理、常规攻防与报告规范。根据资格赛成绩排名，选拔晋级主赛程的队伍。本届共 23 支队伍晋级。</p>
+          </div>
+          <div class="card" style="border-color:rgba(21,184,166,.5); box-shadow:0 0 0 1px rgba(21,184,166,.25), var(--shadow);">
+            <span class="badge live" style="margin-bottom:12px;"><span class="dot"></span>第三周 · 进行中</span>
+            <h3>主赛程</h3>
+            <p class="mono muted" style="font-size:.85rem; margin-bottom:10px;">11/23 – 11/29</p>
+            <p>晋级队伍围绕隔离靶场内的既定靶标开展攻防对抗，按权益获取、留痕控制、交付质量与时间加成综合计分。交付报告在时间窗内滚动提交，裁判组实时评审。</p>
+          </div>
+          <div class="card">
+            <span class="badge upcoming" style="margin-bottom:12px;"><span class="dot"></span>第四周 · 即将开始</span>
+            <h3>决赛答辩</h3>
+            <p class="mono muted" style="font-size:.85rem; margin-bottom:10px;">11/30 – 12/06</p>
+            <p>主赛程排名靠前的队伍进入决赛答辩，就技术路径、证据链与修复建议进行现场陈述与质询。裁判组结合主赛程成绩与答辩表现核定最终名次。</p>
+          </div>
+        </div>
+
+        <div class="note" style="margin-top:28px;">
+          <span class="mark">i</span>
+          <span>赛程时间以赛区时间为准。各阶段的具体提交时间窗、评审节点与补充说明，由组委会通过参赛队渠道另行通知。</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="fb-name">Arena-9 网络对抗竞赛组委会</div>
+          <p>授权攻防演练赛事。所有演练均在隔离靶场环境中进行，与公共互联网不互通。</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>赛事</h4>
+            <ul>
+              <li><a href="schedule.html">赛程安排</a></li>
+              <li><a href="rules.html">评分规则</a></li>
+              <li><a href="teams.html">参赛队伍</a></li>
+              <li><a href="history.html">历史回顾</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>联系</h4>
+            <ul>
+              <li><a href="mailto:organizer@arena-9.example">organizer@arena-9.example</a></li>
+              <li><a href="mailto:appeal@arena-9.example">appeal@arena-9.example（申诉与举报）</a></li>
+              <li><a href="organizer.html">组织方信息</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025–<span id="year">2026</span> Arena-9 组委会</span>
+        <span class="muted">示例展示站点 · 内容用于赛事信息公示</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

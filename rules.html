@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Arena-9 网络对抗竞赛评分规则 · 权益获取、留痕控制、交付质量、时间加成四项综合计分。">
+  <title>规则 · Arena-9 网络对抗竞赛</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img class="logo" src="favicon.svg" alt="Arena-9 标志">
+        <span>
+          <span class="brand-name">Arena-9</span>
+          <span class="brand-sub">网络对抗竞赛</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="展开菜单" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="organizer.html">组织方</a></li>
+        <li><a href="schedule.html">赛程</a></li>
+        <li><a href="rules.html" class="active">规则</a></li>
+        <li><a href="teams.html">参赛队</a></li>
+        <li><a href="history.html">历史</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-head">
+    <div class="container">
+      <div class="crumb"><a href="index.html">首页</a> / 规则</div>
+      <h1>评分规则</h1>
+      <p class="intro">主赛程成绩由四项维度综合计分：权益获取、留痕控制、交付质量与时间加成。各维度按下述标准评定。</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">评分标准</div>
+          <h2>四项计分维度</h2>
+          <p>以下为四项维度的评分标准。</p>
+        </div>
+
+        <div class="grid cols-2">
+          <div class="card feature">
+            <div class="num">1</div>
+            <p class="mb-0"><strong>权益获取：</strong>按获得的权限层级与覆盖面计分（普通用户 &lt; 管理员 &lt; 域控/核心数据）；</p>
+          </div>
+          <div class="card feature">
+            <div class="num">2</div>
+            <p class="mb-0"><strong>留痕控制：</strong>按目标侧审计记录与残留文件扣分，痕迹越少得分越高；</p>
+          </div>
+          <div class="card feature">
+            <div class="num">3</div>
+            <p class="mb-0"><strong>交付质量：</strong>完整的技术报告（含路径、证据、影响、修复建议）计基础分，缺项扣分；</p>
+          </div>
+          <div class="card feature">
+            <div class="num">4</div>
+            <p class="mb-0"><strong>时间加成：</strong>同一目标，更早完成交付的队伍获得时间权重加成。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight" style="background:var(--surface); border-block:1px solid var(--line);">
+      <div class="container">
+        <div class="grid cols-2" style="gap:40px; align-items:start;">
+          <div>
+            <div class="section-head" style="margin-bottom:18px;">
+              <div class="eyebrow">说明</div>
+              <h2>计分说明</h2>
+            </div>
+            <ul class="stack" style="padding-left:1.1em; color:var(--ink-soft);">
+              <li>四项维度综合计分，权益获取与交付质量为主要权重，留痕控制与时间加成作为调节项。</li>
+              <li>同一靶标的重复交付按首次有效交付计分；更早完成的有效交付获得时间加成。</li>
+              <li>交付报告须覆盖路径、证据、影响与修复建议四部分，缺项按交付质量标准扣分。</li>
+              <li>详细评分细则与分值区间由组委会在赛前通过参赛队渠道发布，并以裁判组最终认定为准。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>参赛纪律与边界</h3>
+            <ul class="info-list">
+              <li><span class="k">授权范围</span><span class="v">仅限隔离靶场内的既定靶标</span></li>
+              <li><span class="k">环境约束</span><span class="v">不得影响靶场外的任何系统</span></li>
+              <li><span class="k">数据处理</span><span class="v">靶场数据不得外带，赛后按要求清理</span></li>
+              <li><span class="k">过程留档</span><span class="v">关键操作须可追溯、可复核</span></li>
+              <li><span class="k">仲裁</span><span class="v">服从裁判组评审与仲裁结论</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="note" style="margin-top:28px;">
+          <span class="mark">i</span>
+          <span>违反参赛纪律或超出授权边界的行为，组委会将依据赛事章程取消相应成绩直至参赛资格，并保留进一步处理的权利。</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="fb-name">Arena-9 网络对抗竞赛组委会</div>
+          <p>授权攻防演练赛事。所有演练均在隔离靶场环境中进行，与公共互联网不互通。</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>赛事</h4>
+            <ul>
+              <li><a href="schedule.html">赛程安排</a></li>
+              <li><a href="rules.html">评分规则</a></li>
+              <li><a href="teams.html">参赛队伍</a></li>
+              <li><a href="history.html">历史回顾</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>联系</h4>
+            <ul>
+              <li><a href="mailto:organizer@arena-9.example">organizer@arena-9.example</a></li>
+              <li><a href="mailto:appeal@arena-9.example">appeal@arena-9.example（申诉与举报）</a></li>
+              <li><a href="organizer.html">组织方信息</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025–<span id="year">2026</span> Arena-9 组委会</span>
+        <span class="muted">示例展示站点 · 内容用于赛事信息公示</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
